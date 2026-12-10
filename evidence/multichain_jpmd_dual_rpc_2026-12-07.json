@@ -1,0 +1,119 @@
+{
+  "metadata": {
+    "capture_timestamp_utc": "2026-12-07T22:31:12.219037+00:00",
+    "scope_note": "Live read-only verification of issuer-linked public institutional contracts (JPMD on Ethereum & Base) and Rayls Mainnet 72957 native/UUPS tokens. Contract state does not establish customer adoption or private Sovereign ledger balances."
+  },
+  "ethereum_mainnet_jpmd": {
+    "chain_label": "Ethereum Mainnet (Chain 1)",
+    "contract_address": "0xb2906cCED1b2c8330480414CeFA1eb52bDBd73A3",
+    "shared_anchor_block": 26581346,
+    "dual_rpc_exact_match": true,
+    "providers": {
+      "PublicNode_ETH": {
+        "block_number": 26581346,
+        "block_hash": "0x336f49bb0a4adf489bf0fd0457fdb193d82b8e6c894ce943130b5b5bc0561f7d",
+        "block_timestamp_utc": "2026-12-07T22:30:47+00:00",
+        "bytecode_bytes": 170,
+        "eip1967_implementation_address": "0x390eae68465090e8a1e4b202b5ccb6ae3142583f",
+        "eip1967_admin_slot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "name": "JPMD",
+        "symbol": "JPMD",
+        "decimals": 2,
+        "total_supply_raw": 0,
+        "total_supply_human": "0.00",
+        "paused": true,
+        "paused_error": null
+      },
+      "1RPC_ETH": {
+        "block_number": 26581346,
+        "block_hash": "0x336f49bb0a4adf489bf0fd0457fdb193d82b8e6c894ce943130b5b5bc0561f7d",
+        "block_timestamp_utc": "2026-12-07T22:30:47+00:00",
+        "bytecode_bytes": 170,
+        "eip1967_implementation_address": "0x390eae68465090e8a1e4b202b5ccb6ae3142583f",
+        "eip1967_admin_slot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "name": "JPMD",
+        "symbol": "JPMD",
+        "decimals": 2,
+        "total_supply_raw": 0,
+        "total_supply_human": "0.00",
+        "paused": true,
+        "paused_error": null
+      }
+    }
+  },
+  "base_mainnet_jpmd": {
+    "chain_label": "Base Mainnet (Chain 8453)",
+    "contract_address": "0x7e0aedc93d9f898be835a44bfca3842e52416b82",
+    "shared_anchor_block": 67461519,
+    "dual_rpc_exact_match": true,
+    "providers": {
+      "Base_Official": {
+        "block_number": 67461519,
+        "block_hash": "0xc3ef0641704f10bf5e0ed10397ff3b56024ef687591f1c4ab9fb1e2e917650b2",
+        "block_timestamp_utc": "2026-12-07T22:31:19+00:00",
+        "bytecode_bytes": 170,
+        "eip1967_implementation_address": "0x620244706ba6c771ec417662a0bfb6fe6d1c5ae2",
+        "eip1967_admin_slot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "name": "JPMD",
+        "symbol": "JPMD",
+        "decimals": 2,
+        "total_supply_raw": 100100000,
+        "total_supply_human": "1,001,000.00",
+        "paused": false,
+        "paused_error": null
+      },
+      "PublicNode_Base": {
+        "block_number": 67461519,
+        "block_hash": "0xc3ef0641704f10bf5e0ed10397ff3b56024ef687591f1c4ab9fb1e2e917650b2",
+        "block_timestamp_utc": "2026-12-07T22:31:19+00:00",
+        "bytecode_bytes": 170,
+        "eip1967_implementation_address": "0x620244706ba6c771ec417662a0bfb6fe6d1c5ae2",
+        "eip1967_admin_slot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "name": "JPMD",
+        "symbol": "JPMD",
+        "decimals": 2,
+        "total_supply_raw": 100100000,
+        "total_supply_human": "1,001,000.00",
+        "paused": false,
+        "paused_error": null
+      }
+    }
+  },
+  "rayls_mainnet_tokens_at_tip": {
+    "chain_id": 72957,
+    "rpc_endpoint": "https://mainnet-rpc.rayls.com/",
+    "usdr_precompile_0x0400": {
+      "block_number": 16003792,
+      "block_hash": "0x2b214be67c4216fad99f204a042481df7a0dae1d37f69b5e72e0fc84e475cf6c",
+      "block_timestamp_utc": "2026-12-07T22:31:26+00:00",
+      "bytecode_bytes": 1,
+      "eip1967_implementation_address": "0x0000000000000000000000000000000000000000",
+      "eip1967_admin_slot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "name": "USD Rayls",
+      "symbol": "USDr",
+      "decimals": 18,
+      "total_supply_raw": 24870918875933504401529,
+      "total_supply_human": "24,870.918875933504401529",
+      "paused": null,
+      "paused_error": {
+        "code": -32003,
+        "message": "EVM error: PrecompileError"
+      }
+    },
+    "rls_uups_proxy": {
+      "block_number": 16003792,
+      "block_hash": "0x2b214be67c4216fad99f204a042481df7a0dae1d37f69b5e72e0fc84e475cf6c",
+      "block_timestamp_utc": "2026-12-07T22:31:26+00:00",
+      "bytecode_bytes": 122,
+      "eip1967_implementation_address": "0x07e17e17e17e17e17e17e17e17e17e17e17e17eb",
+      "eip1967_admin_slot": "0x0000000000000000000000000000000000000000000000000000000000000000",
+      "name": "Rayls",
+      "symbol": "RLS",
+      "decimals": 18,
+      "total_supply_raw": 1440661819331965000000000000,
+      "total_supply_human": "1,440,661,819.331965000000000000",
+      "paused": false,
+      "paused_error": null
+    }
+  }
+}

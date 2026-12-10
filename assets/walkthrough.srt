@@ -1,0 +1,87 @@
+1
+00:00:02,300 --> 00:00:05,850
+What is the best blockchain for institutional finance?
+
+2
+00:00:10,000 --> 00:00:15,450
+There is no single chain that solves all three.
+
+3
+00:00:15,450 --> 00:00:15,990
+What do you mean?
+
+4
+00:00:16,600 --> 00:00:18,000
+Allow me to explain.
+
+5
+00:00:18,000 --> 00:00:20,400
+Let's match each network to the workload.
+
+6
+00:00:20,400 --> 00:00:24,500
+Canton leads Daml capital markets.
+
+7
+00:00:24,500 --> 00:00:28,000
+Base connects to Ethereum's open liquidity and application ecosystem.
+
+8
+00:00:28,000 --> 00:00:34,000
+Arc is built around USDC. Each network makes a different trade-off.
+
+9
+00:00:34,340 --> 00:00:37,500
+What changes when a bank owns its execution ledger?
+
+10
+00:00:37,500 --> 00:00:41,500
+Customer activity can stay inside the bank's own perimeter.
+
+11
+00:00:41,500 --> 00:00:45,400
+A shared hub coordinates encrypted settlement between institutions.
+
+12
+00:00:45,400 --> 00:00:49,800
+An auditor can inspect through a view key without moving funds.
+
+13
+00:00:50,000 --> 00:00:52,600
+Let's check what the public chain data shows.
+
+14
+00:00:52,600 --> 00:00:58,000
+JPMD: 1,001,000 on Base; paused at zero on Ethereum at the pinned blocks.
+
+15
+00:00:58,000 --> 00:01:02,000
+That shows contract issuance, not the number of customers.
+
+16
+00:01:02,000 --> 00:01:08,000
+Enygma's public testnet showed encrypted notes and no exposed ERC-20 transfers.
+
+17
+00:01:10,400 --> 00:01:15,000
+With the guard off, Bank A can dispatch to both corridors.
+
+18
+00:01:15,000 --> 00:01:20,500
+With the guard on, frozen Bank B stops while active Bank C keeps clearing.
+
+19
+00:01:20,500 --> 00:01:22,000
+These are local contract tests, not live validator measurements.
+
+20
+00:01:32,140 --> 00:01:34,790
+Canton for capital markets; Base or Arc for open dollars.
+
+21
+00:01:34,790 --> 00:01:37,550
+Rayls or Prividium when a bank needs more execution control and privacy.
+
+22
+00:01:37,550 --> 00:01:42,000
+For full breakdown, analysis, code evidence and reproduction steps, read the full published article on Medium below.

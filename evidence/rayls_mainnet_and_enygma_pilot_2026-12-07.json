@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "capture_timestamp_utc": "2026-12-07T22:31:12.219037+00:00",
+    "scope_note": "Live telemetry from Rayls Public Chain Mainnet (72957) and Enygma Public testnet pilot (7295799). Behind-the-firewall Rayls Sovereign instances and private auditor decryption are not publicly observable.",
+    "mainnet_client_version": "1.5.3 (6611b476d571e09b10b7e580a82e218cd68696b0)",
+    "mainnet_tip_at_capture": 16003792,
+    "testnet_tip_at_capture": 27437640,
+    "mainnet_gas_price_gwei_usdr": 48.0
+  },
+  "mainnet_100block_scan": {
+    "block_start": 16003693,
+    "block_end": 16003792,
+    "blocks_checked": 100,
+    "parent_hash_links_verified": 99,
+    "mean_interval_sec": 1.293,
+    "min_interval_sec": 1,
+    "max_interval_sec": 2,
+    "base_fee_gwei_usdr": 48.0,
+    "total_txs_in_window": 0,
+    "blockscout_cached_stats": {
+      "mainnet_total_blocks": 15998286,
+      "mainnet_total_transactions": 397043,
+      "testnet_total_blocks": 27436664,
+      "note": "Blockscout total_blocks is a cached indexed count rather than real-time chain tip."
+    }
+  },
+  "rayls_precompile_and_safe": {
+    "safe_singleton_address": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+    "safe_bytecode_bytes": 12180,
+    "safe_version": "1.4.1",
+    "safe_threshold": 1,
+    "p256_0x0100_mainnet_valid_call": "0x",
+    "p256_0x0100_mainnet_tampered_call": "0x",
+    "p256_0x0100_testnet_valid_call": "0x",
+    "p256_0x0100_estimate_gas": 27745,
+    "empty_0x0199_estimate_gas": 27745,
+    "note": "In public Axyl (Prague default, Osaka disabled), EIP-7951 0x0100 is inactive by default while 0x0400 native ERC-20 is registered; Enygma Public passkeys derive secp256k1 keys client-side."
+  },
+  "public_vs_enygma_pilot_visibility": {
+    "mainnet_transparent_transfer": {
+      "network": "Rayls Mainnet 72957",
+      "tx_hash": "0x691553ff7cc5760456833120fcc2b4b2829a63df6e1401a87f9adf8b8e37db33",
+      "block": 15506886,
+      "from": "0x10536812B5eab3caf7fbf09296005C9f04C99ABe",
+      "to": "0x07E17E17e17E17E17E17E17e17E17e17E17E17E2",
+      "method": "0x026e402b",
+      "token_transfers_exposed": 1,
+      "gas_used": 115443,
+      "visible_erc20_transfer": [
+        {
+          "token": "RLS",
+          "from": "0x10536812B5eab3caf7fbf09296005C9f04C99ABe",
+          "to": "0x07E17E17e17E17E17E17E17e17E17e17E17E17E2",
+          "raw_total": "3830453482000000000000"
+        }
+      ]
+    },
+    "enygma_public_testnet_shielded": {
+      "network": "Rayls Testnet 7295799 (Enygma Public testnet pilot)",
+      "vault_contract_on_rayls": "0x9C5Ad5e5Ea5b5910E7fD1E1CC7b70ce0e4bF06c2",
+      "vault_name": "SharedVaultProxy",
+      "vault_proxy_type": "eip1967",
+      "tx_hash": "0xcf03bec70572a7e00f1c7fa0edd578791a3ab32b6ec8f660cde4f21a1bc7760b",
+      "block": 24666255,
+      "relayer_sender": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8",
+      "method": "transferV2",
+      "token_transfers_exposed": 0,
+      "gas_used": 1247198,
+      "gas_price_wei": 48000000000,
+      "chain_fee_wei": 59865504000000000,
+      "chain_fee_usdr": "0.059865504",
+      "exact_gas_fee_math_matches": true,
+      "emitted_event_names": [
+        "Nullifier",
+        "Commitment",
+        "Commitment",
+        "Commitment",
+        "EncryptedNote",
+        "EncryptedNote",
+        "EncryptedNote"
+      ],
+      "scope_limit": "Public explorer shows relayer address, vault contract, Nullifier, Commitment, and EncryptedNote events, while counterparty addresses and amounts stay omitted from public logs. Auditor decryption was not directly executed; auditor view scope follows docs.rayls.com/docs/enygma-public."
+    }
+  },
+  "pinned_github_commits": {
+    "raylsnetwork/axyl": {
+      "repo": "https://github.com/raylsnetwork/axyl",
+      "head_sha": "8bf37e5c8352fc97250a2891739682f9945bd75d",
+      "head_commit_utc": "2026-12-07T15:40:58Z"
+    },
+    "raylsnetwork/rayls-sovereign-contracts": {
+      "repo": "https://github.com/raylsnetwork/rayls-sovereign-contracts",
+      "head_sha": "ed8863885c8ed5d5d317d47a34c063907192687a",
+      "head_commit_utc": "2026-10-15T16:32:19Z"
+    },
+    "raylsnetwork/rayls-sovereign-relayer": {
+      "repo": "https://github.com/raylsnetwork/rayls-sovereign-relayer",
+      "head_sha": "b01b427de4cfc2ac66e75eba0d5070b73a3b137c",
+      "head_commit_utc": "2026-10-15T15:55:07Z"
+    }
+  }
+}
