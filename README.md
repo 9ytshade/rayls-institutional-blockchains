@@ -2,7 +2,7 @@
 
 There is no single best blockchain for institutional finance. The right fit depends on the workload: institutions may choose [Canton Network](https://www.canton.network/) for multi-bank capital-markets settlement, [Base](https://www.jpmorgan.com/payments/newsroom/jpm-coin-usd-deposit-token-institutional-clients) or [Circle Arc](https://www.circle.com/pressroom/circle-launches-arc-mainnet-an-economic-operating-system-for-the-internet) for open stablecoin liquidity, or private EVM architectures such as [ZKsync Prividium](https://docs.zksync.io/zk-stack/prividium/overview) and [Rayls Sovereign](https://www.rayls.com/products/sovereign?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=9ytshade) when a bank needs more control over its execution environment.
 
-> Read the full editorial edition on Medium: **[PASTE LIVE MEDIUM ARTICLE URL HERE BEFORE POSTING]**
+> Read the full editorial edition on Medium: **https://9ytshade.medium.com/what-is-the-best-blockchain-for-institutional-finance-1c90e96a2ffd**
 >
 > GitHub repository: [https://github.com/9ytshade/rayls-institutional-blockchains](https://github.com/9ytshade/rayls-institutional-blockchains)
 >
